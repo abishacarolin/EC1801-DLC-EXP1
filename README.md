@@ -133,6 +133,7 @@ and successfully implemented using Verilog HDL.
 
 ### OUTPUT
 <img width="643" height="328" alt="WhatsApp Image 2026-11-29 at 9 58 02 PM" src="https://github.com/user-attachments/assets/9509396e-82d3-4bd7-9211-8ba37efed85e" />
+
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
 
 ## Result
