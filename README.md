@@ -124,20 +124,17 @@ o	F
 6.	Verify that F = 0 whenever B and D are different.
 The waveform should agree with the truth table.
 
-
-<img width="720" height="403" alt="DLCD EXP 2(2) " src="https://github.com/user-attachments/assets/3e0c431f-feb7-464e-8b23-00266cb0e367" />
-
 ### Expected Result
 The Boolean function
 F(A,B,C,D)=Σm(0,2,5,7,8,10,13,15), which simplifies to F=B'D'+BD.
 was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
+<img width="720" height="403" alt="DLCD EXP 2(2) " src="https://github.com/user-attachments/assets/3e0c431f-feb7-464e-8b23-00266cb0e367" />
+
 ### OUTPUT
-<img width="1920" height="1080" alt="Screenshot 2026-11-06 140941" src="https://github.com/user-attachments/assets/0bc7cefd-2781-4ab1-a4d8-91b7f67b0dc4" />
+<img width="643" height="328" alt="WhatsApp Image 2026-11-29 at 9 58 02 PM" src="https://github.com/user-attachments/assets/9509396e-82d3-4bd7-9211-8ba37efed85e" />
+The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
 
-
-
-
-Result
+## Result
 Thus, the Boolean function was minimized, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
 
