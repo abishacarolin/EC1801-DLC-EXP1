@@ -129,6 +129,7 @@ The Boolean function
 F(A,B,C,D)=Σm(0,2,5,7,8,10,13,15), which simplifies to F=B'D'+BD.
 was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
+
 <img width="720" height="403" alt="DLCD EXP 2(2) " src="https://github.com/user-attachments/assets/3e0c431f-feb7-464e-8b23-00266cb0e367" />
 
 ### OUTPUT
